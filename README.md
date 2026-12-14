@@ -3,7 +3,8 @@
 
 <div align="center">
 
-![SamDev Pulse](![samdev-pulse](https://samdev-pulse.vercel.app/api/profile?username=md-owais9956&leetcode=md_owais_&align=center))
+![samdev-pulse](https://samdev-pulse.vercel.app/api/profile?username=md-owais9956&leetcode=md_owais_&align=center&activity=all)
+
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=B5C8F7&center=true&vCenter=true&width=850&height=100&lines=Software+Developer+by+Chance;Philosopher+by+Curiosity;Debugging+Code%2C+Questioning+Reality;Searching+for+Logic+in+Both;My+Code+Works+in+Theory" alt="Introduction" />
 
